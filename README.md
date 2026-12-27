@@ -82,6 +82,7 @@ Join your world (you'll see *Cubewright add-on ready*), then type, with your com
 ```
 
 Find the address on a Mac in *System Settings → Wi-Fi → Details*, on Windows with `ipconfig`.
+On an iPad? See the [iPad guide](docs/ipad-setup.md).
 Phone and computer must be on the same Wi-Fi (for a cloud server, see [Running on a server](#running-on-a-server)).
 
 **🟢 *Cubewright connected* — you're ready to build.**
